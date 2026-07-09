@@ -36,5 +36,5 @@ Star schema consisting of:
 - Revenue showed positive month-over-month growth.
 
 ## Dashboard Preview
+<img width="1607" height="733" alt="image" src="https://github.com/user-attachments/assets/b1ae5a56-d68c-42bf-b38b-c3b934f10d31" />
 
-![Dashboard](Screenshots/dashboard.png)
